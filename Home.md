@@ -1,5 +1,10 @@
 Welcome to the **Software Evolution** group assignment. Each group will have to work as a collaborative team on the assignment, following all best practices of collaborative software development and software evolution. This repository serves as the **base code** for the assignments. All teams start from this basis and have to build new features or improvements on top of it.
 
+# Evaluation
+
+The group work will not be evaluated on the end result (i.e. the final working product), but on the iterative collaborative test-driven and quality-driven process that was followed to create this project.
+The requirements that will be evaluated for each group are enumerated below. Please respect all these requirements throughout the course of the project.
+
 # Requirements
 
 * All useful features offered by GitHub should be used during the project, as one of the goals of the assignment is to get practical experience with GitHub-based collaborative development.
@@ -7,6 +12,3 @@ Welcome to the **Software Evolution** group assignment. Each group will have to 
 * The group *must* follow a pull-based or branch-based development process to implement all the issues.
 * The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment)
 
-# Evaluation
-
-The group work will not be evaluated on the end result (i.e. the final working product), but on the iterative collaborative test-driven and quality-driven process that was followed to create this project.
