@@ -7,13 +7,13 @@ The requirements that will be evaluated for each group are enumerated below. Ple
 
 # Requirements
 
-1. **Use of GitHub features** All useful features offered by the GitHub platform should be used during the project, as one of the goals of the assignment is to get practical experience with GitHub-based collaborative development.
-2. **Issues** The functionality that each group is required to implement is provided as a list of *issues* under the Issues tab of this repository. Issues labeled as *required* **must** be implemented by each group as a first priority. In addition to this, group members need to implement as many as possible of the other issues.  
-3. **Individual contributions** The group *must* follow a pull-based or branch-based development process to implement all the issues.
-4. **Version and release management** Groups *must* follow an incremental release process, using GitHub's **release** mechanism to create a new fully functional version of the application after every single implemented issue. Releases must have associated git **tags** that follow a semantic versioning compliant versioning scheme.
-5. **Automated builds and CI/CD** The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment) process.
-6. **Quality analysis**
-7. **Automated testing**
-8. **Use of AI tools** Groups and individual group members are *allowed* to use AI tools during any phase of the collaborative development process, and for any purpose. However, when doing so, it is **required** to explicitly document and announce wherever appropriate (e.g. in the source code, in the documentation, in the form of issue and pull request comments, in the wiki of the repository and so on) *when*, *why* and *how* AI was used, by *whom* and which specific AI tool (including its specific version and underlying model).
+1. **Use of GitHub features.** All useful features offered by the GitHub platform should be used during the project, as one of the goals of the assignment is to get practical experience with GitHub-based collaborative development.
+2. **Issues.** The functionality that each group is required to implement is provided as a list of *issues* under the Issues tab of this repository. Issues labeled as *required* **must** be implemented by each group as a first priority. In addition to this, group members need to implement as many as possible of the other issues.  
+3. **Individual contributions.** The group *must* follow a pull-based or branch-based development process to implement all the issues.
+4. **Version and release management.** Groups *must* follow an incremental release process, using GitHub's **release** mechanism to create a new fully functional version of the application after every single implemented issue. Releases must have associated git **tags** that follow a semantic versioning compliant versioning scheme.
+5. **Automated builds and CI/CD.** The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment) process.
+6. **Quality analysis.**
+7. **Automated testing.**
+8. **Use of AI tools.** Groups and individual group members are *allowed* to use AI tools during any phase of the collaborative development process, and for any purpose. However, when doing so, it is **required** to explicitly document and announce wherever appropriate (e.g. in the source code, in the documentation, in the form of issue and pull request comments, in the wiki of the repository and so on) *when*, *why* and *how* AI was used, by *whom* and which specific AI tool (including its specific version and underlying model).
 
 
