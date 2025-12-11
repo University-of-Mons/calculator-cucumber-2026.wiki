@@ -12,6 +12,8 @@ The requirements that will be evaluated for each group are enumerated below. Ple
 3. **Individual contributions** The group *must* follow a pull-based or branch-based development process to implement all the issues.
 4. **CI/CD** The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment)
 5. **Release management**
-6. Quality analysis
-7. Automated testing
+6. **Quality analysis**
+7. **Automated testing**
+8. **Use of AI tools** Groups and individual group members are *allowed* to use AI tools during any phase of the collaborative development process, and for any purpose. However, when doing so, it is **required** to explicitly document and announce wherever appropriate (e.g. in the source code, in the documentation, in the form of issue and pull request comments, in the wiki of the repository and so on) *when*, *why* and *how* AI was used, by *whom* and which specific AI tool (including its specific version and underlying model).
+
 
