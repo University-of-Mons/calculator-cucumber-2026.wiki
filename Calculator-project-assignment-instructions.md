@@ -1,0 +1,1 @@
+Welcome to the **Software Evolution** group assignment. Each group will have to work as a collaborative team on the assignment, following all best practices of collaborative software development and software evolution. This repository serves as the **base code** for the assignments. All teams start from this basis and have to build new features or improvements on top of it.
