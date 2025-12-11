@@ -7,8 +7,8 @@ The requirements that will be evaluated for each group are enumerated below. Ple
 
 # Requirements
 
-* All useful features offered by GitHub should be used during the project, as one of the goals of the assignment is to get practical experience with GitHub-based collaborative development.
-* The functionality that each group is required to implement is provided as a list of *issues* under the Issues tab of this respository.
-* The group *must* follow a pull-based or branch-based development process to implement all the issues.
-* The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment)
+1. *Use of GitHub features* All useful features offered by the GitHub platform should be used during the project, as one of the goals of the assignment is to get practical experience with GitHub-based collaborative development.
+2. The functionality that each group is required to implement is provided as a list of *issues* under the Issues tab of this respository.
+3. The group *must* follow a pull-based or branch-based development process to implement all the issues.
+4. The project *must* used GitHub Actions workflows to ensure an automated CI/CD (continuous integration and continuous deployment)
 
