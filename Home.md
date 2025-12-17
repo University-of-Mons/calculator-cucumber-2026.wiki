@@ -23,6 +23,10 @@ For all commits, it is recommended to use the [conventional commits specificatio
 
 # Presentation
 
-After the projet's end, and regardless of its outcome and status, each group **must** orally present and reflect on their experience throughout the project, in terms of good and bad practices, lessons learned, problems encountered and how they were overcome. The presentation can be supported by slides, and **must** involve each individual group member (i.e., each group member **must** do part of the presentation). While the structure of the presentation is left to the imagination of each group, below are some concrete instructions on what the presentation should focus on.
+After the projet's end, and regardless of its outcome and status, each group **must** orally present and reflect on their experience throughout the project, in terms of good and bad practices, lessons learned, problems encountered and how they were overcome. Think of it as a kind of SWOT analysis of the project, focusing on its Strengths, Weaknesses, Opportunities and Threats. The presentation can be supported by slides, and **must** involve each individual group member (i.e., each group member **must** do part of the presentation). While the structure of the presentation is left to the imagination of each group, below are some concrete instructions on what the presentation should focus on.
 
-TO DO: Write here.
+- Do **not** use any AI tool for helping to generate the presentation slides! The presentation is meant to reflect the *personal experience* of the group and its individual members, and AI tools cannot read your minds...
+- Which automation mechanisms (in general) were used throughout the project? More specifically, did you use any AI-based tool during the project? Which tools, why, and for which activities? 
+- How did you perceive the experience with using these automation mechanisms (AI or other)? Positively? Negatively? Which tool brought added value? Did you encounter any shortcomings, limitations or problems with some of them?
+- Which collaborative process did you follow as a group to evolve the initial code in an incremental and iterative way across its different releases? How did you maintain the code and test quality standards across the different releases? How does the code and test quality of the final release compare to the original one? 
+- Do you have any concrete suggestions for the teachers of the software evolution course on how to organise the group project assignment next year?
