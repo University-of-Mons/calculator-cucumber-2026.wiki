@@ -4,7 +4,7 @@ Welcome to the **Software Evolution** group assignment. Each group will have to 
 
 Students will be evaluated in two different ways:
 1. While it is required to have a fully functional working product at the end, with high code quality and sufficient test coverage, the group assignment will be evaluated on the basis of **the iterative collaborative test-driven and quality-driven process that was followed to evolve the product**. The individual contributions of each group member will be taken into account. The requirements that need to be respected throughout the course of the project are enumerated in the **Requirements** section below.
-2. After project delivery before the imposed deadline, each group **must** also orally present and reflect on the group assignment. The expected contents of this presentation is explained in the **Presentation** section below.
+2. After project delivery before the imposed deadline, each group **must** do an *oral presentation* that reflects on the group assignment. The expected contents of this presentation is explained in the **Presentation** section below.
 
 # Requirements
 
