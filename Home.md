@@ -2,8 +2,8 @@ Welcome to the **Software Evolution** group assignment. Each group will have to 
 
 # Evaluation
 
-The group work will not be evaluated on the end result (i.e. the final working product), but on the iterative collaborative test-driven and quality-driven process that was followed to create this project.
-The requirements that will be evaluated for each group are enumerated below. Please respect all these requirements throughout the course of the project.
+1. While it is required to have a fully functional working product at the end, with high code quality and sufficient test coverage, the group assignment will be evaluated on the basis of **the iterative collaborative test-driven and quality-driven process that was followed to evolve the product**. The individual contributions of each group member will be taken into account. The requirements that need to be respected throughout the course of the project are enumerated in the **Requirements** section below.
+2. After project delivery before the imposed deadline, each group **must** also orally present and reflect on the group assignment. The expected contents of this presentation is explained in the **Presentation** section below.
 
 # Requirements
 
@@ -18,3 +18,5 @@ For all commits, it is recommended to use the [conventional commits specificatio
 7. **Automated testing.** Every source code change *MUST* be tested using the unit testing framework, as well as BDD-based scenarios. Test coverage analysis should be automated, and test coverage should be high. For each modification or addition of new code, unit tests and BDD tests need to be added or modified as well.
 8. **Platform independence.** The application needs to be executable in a platform-independent way (i.e., on Windows, Mac OS, or Linux), using the integrated build system, without requiring the user to manually install any specific software.
 9. **Use of AI tools.** Groups and individual group members are *allowed* to use AI tools during any phase of the collaborative development process, and for any purpose. However, when doing so, it is **required** to explicitly document and announce wherever appropriate (e.g. in the source code, in the documentation, in the form of issue and pull request comments, in the wiki of the repository and so on) *when*, *why* and *how* AI was used, by *whom* and which specific AI tool (including its specific version and underlying model).
+
+# Presentation
