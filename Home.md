@@ -2,6 +2,7 @@ Welcome to the **Software Evolution** group assignment. Each group will have to 
 
 # Evaluation
 
+Students will be evaluated in two different ways:
 1. While it is required to have a fully functional working product at the end, with high code quality and sufficient test coverage, the group assignment will be evaluated on the basis of **the iterative collaborative test-driven and quality-driven process that was followed to evolve the product**. The individual contributions of each group member will be taken into account. The requirements that need to be respected throughout the course of the project are enumerated in the **Requirements** section below.
 2. After project delivery before the imposed deadline, each group **must** also orally present and reflect on the group assignment. The expected contents of this presentation is explained in the **Presentation** section below.
 
@@ -20,3 +21,6 @@ For all commits, it is recommended to use the [conventional commits specificatio
 9. **Use of AI tools.** Groups and individual group members are *allowed* to use AI tools during any phase of the collaborative development process, and for any purpose. However, when doing so, it is **required** to explicitly document and announce wherever appropriate (e.g. in the source code, in the documentation, in the form of issue and pull request comments, in the wiki of the repository and so on) *when*, *why* and *how* AI was used, by *whom* and which specific AI tool (including its specific version and underlying model).
 
 # Presentation
+
+After the projet's end, and regardless of its outcome and status, each group **must** 
+TO DO: Write here.
